@@ -37,3 +37,6 @@ After:
 - Ability to identify UX and accessibility issues and solve them effectively
 - Skill in organizing web content for clarity, usability, and engagement
 - Experience redesigning real-world based sites with limited structure
+
+
+*Disclaimer: the only accessible pages are the Home page, the “Rent a Plot” page, and the “Gardening Tips” page per the project’s requirements.*
